@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "paths": {
+      "@gwent/shared": ["../shared/src/index.ts"],
+      "@gwent/shared/*": ["../shared/src/*"]
+    }
+  },
+  "include": ["src"]
+}
